@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nom": "Programme novembre 2026",
+  "nom": "Plan décembre — dos calé",
   "progression": {
     "regles": [
       "+5 kg sur les machines à charge guidée",
@@ -12,12 +12,12 @@
   },
   "fin_de_seance": {
     "muscu": [
-      "Tapis 15-20 min tranquille",
-      "Gainage (voir liste du jour)",
-      "9 étirements"
+      "Bloc tronc 8 min (voir liste du jour)",
+      "Vélo semi-allongé 10 min facile ou tapis 15 min tranquille",
+      "9 étirements, position de l'enfant et figure 4 en priorité"
     ],
     "cardio": [
-      "Gainage (voir liste du jour)",
+      "Bloc tronc (voir liste du jour)",
       "9 étirements"
     ]
   },
@@ -34,88 +34,73 @@
     {
       "id": "jambes",
       "jour": "Lundi",
-      "nom": "Jambes et fessiers",
+      "nom": "Jambes (machines, dos calé)",
       "type": "muscu",
       "seance_csv": "Jambes",
       "exercices": [
         {
-          "nom": "Hack squat",
-          "series": 4,
-          "reps": 8,
-          "charge_kg": 60,
-          "detail": "30 kg/côté (disques), 4 séries maximum",
-          "repos_s": 90,
-          "progression": "+2,5 kg/côté",
-          "chauffe": {
-            "reps": 10,
-            "charge_kg": 0
-          },
-          "gif": "assets/gifs/hack-squat.gif"
-        },
-        {
-          "nom": "Presse 45° pieds hauts",
+          "nom": "Presse à cuisses",
           "series": 3,
-          "reps": 10,
-          "charge_kg": 80,
-          "detail": "40 kg/côté à tester, pieds en haut de la plateforme",
+          "reps": 12,
+          "charge_kg": 90,
+          "detail": "presse horizontale, dos et bassin collés au dossier — hack squat, presse 45°, hip thrust et SDT en pause (bas du dos)",
           "repos_s": 60,
-          "progression": "+2,5 kg/côté",
+          "progression": "+5 kg",
           "chauffe": {
-            "reps": 10,
-            "charge_kg": 40
+            "reps": 12,
+            "charge_kg": 50
           },
           "gif": "assets/gifs/presse-45.gif",
           "alias": [
-            "Soulevé de terre roumain",
-            "Presse 45°"
+            "Presse à cuisses horizontale"
           ]
         },
         {
-          "nom": "Hip thrust",
-          "series": 3,
-          "reps": 10,
-          "charge_kg": 40,
-          "detail": "40 kg",
-          "repos_s": 60,
-          "progression": "+2,5 kg/côté",
-          "chauffe": {
-            "reps": 10,
-            "charge_kg": 20
-          },
-          "gif": "assets/gifs/hip-thrust.gif"
-        },
-        {
-          "nom": "Leg curl assis",
+          "nom": "Leg extension",
           "series": 3,
           "reps": 12,
           "charge_kg": 35,
-          "detail": "machine guidée, 35 kg",
+          "detail": "montée 1 s, descente 2 s",
           "repos_s": 60,
           "progression": "+5 kg",
           "chauffe": {
             "reps": 12,
             "charge_kg": 15
           },
+          "gif": "assets/gifs/leg-curl-assis.gif"
+        },
+        {
+          "nom": "Leg curl assis",
+          "series": 3,
+          "reps": 12,
+          "charge_kg": 35,
+          "detail": "talons vers les fesses, bassin stable",
+          "repos_s": 60,
+          "progression": "+5 kg",
+          "chauffe": {
+            "reps": 12,
+            "charge_kg": 15
+          },
+          "gif": "assets/gifs/leg-curl-assis.gif",
           "alias": [
             "Leg curl"
-          ],
-          "gif": "assets/gifs/leg-curl-assis.gif"
+          ]
         }
       ],
       "gainage": [
         {
-          "nom": "Planche 2×60 s",
-          "gif": "assets/gifs/planche.gif"
+          "nom": "Bird dog 2×8/côté, lents"
         },
         {
-          "nom": "Dead bug 2×10/côté",
-          "gif": "assets/gifs/dead-bug.gif"
+          "nom": "Pont fessier au sol 2×15",
+          "gif": "assets/gifs/hip-thrust.gif"
         },
         {
-          "nom": "Superman 2×12",
-          "gif": "assets/gifs/superman.gif"
+          "nom": "Planche latérale 2×30 s/côté",
+          "gif": "assets/gifs/planche-laterale.gif"
         }
-      ]
+      ],
+      "note": "Hack squat, presse 45°, hip thrust barre et soulevé de terre en pause (douleurs bas du dos, 3 épisodes en novembre). Arrêt immédiat à la moindre gêne au-dessus de la hanche."
     },
     {
       "id": "poussee",
@@ -193,16 +178,15 @@
       ],
       "gainage": [
         {
+          "nom": "Bird dog 2×8/côté"
+        },
+        {
           "nom": "Planche latérale 2×30 s/côté",
-          "gif": "assets/gifs/planche.gif"
+          "gif": "assets/gifs/planche-laterale.gif"
         },
         {
-          "nom": "Pompes 2×10-12",
-          "gif": "assets/gifs/pompes.gif"
-        },
-        {
-          "nom": "Dead bug 2×10/côté",
-          "gif": "assets/gifs/dead-bug.gif"
+          "nom": "Superman 2×12",
+          "gif": "assets/gifs/superman.gif"
         }
       ]
     },
@@ -220,6 +204,9 @@
         {
           "nom": "Planche 2×60 s",
           "gif": "assets/gifs/planche.gif"
+        },
+        {
+          "nom": "Bird dog 2×8/côté"
         }
       ],
       "exercices": []
@@ -296,16 +283,14 @@
       ],
       "gainage": [
         {
-          "nom": "Planche 2×60 s",
-          "gif": "assets/gifs/planche.gif"
+          "nom": "Bird dog 2×8/côté"
         },
         {
-          "nom": "Planche latérale 2×30 s/côté",
-          "gif": "assets/gifs/planche.gif"
+          "nom": "Pont fessier au sol 2×15",
+          "gif": "assets/gifs/hip-thrust.gif"
         },
         {
-          "nom": "Superman 2×12",
-          "gif": "assets/gifs/superman.gif"
+          "nom": "Extensions banc lombaires sans charge 2×12"
         }
       ]
     },
@@ -325,8 +310,7 @@
           "gif": "assets/gifs/planche.gif"
         },
         {
-          "nom": "Pompes 2×10-12",
-          "gif": "assets/gifs/pompes.gif"
+          "nom": "Bird dog 2×8/côté"
         }
       ],
       "exercices": []
@@ -353,5 +337,6 @@
       "nom": "Pompes",
       "gif": "assets/gifs/pompes.gif"
     }
-  ]
+  ],
+  "note_decembre": "Bloc tronc de 8 min à chaque séance, avant le cardio de fin : bird dog, pont fessier, planche latérale, extensions lombaires. Objectif : stabiliser le bas du dos avant de recharger les jambes."
 }
