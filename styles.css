@@ -914,3 +914,10 @@ html[data-theme="nes"] #screen-today .field input[type=date] {
 }
 html[data-theme="nes"] #screen-today .field input[type=date]::-webkit-date-and-time-value { text-align: left; margin: 0; }
 html[data-theme="nes"] #screen-today .field input[type=date]::-webkit-calendar-picker-indicator { padding: 0; margin: 0; width: 14px; height: 14px; }
+/* iOS : la valeur du champ date se cale en haut à gauche ; on la centre verticalement */
+html[data-theme="nes"] #screen-today .field input[type=date] {
+  display: flex; align-items: center; height: var(--tap); padding-top: 0; padding-bottom: 0; line-height: var(--tap);
+}
+html[data-theme="nes"] #screen-today .field input[type=date]::-webkit-date-and-time-value {
+  display: flex; align-items: center; height: 100%; line-height: 1; text-align: left;
+}
