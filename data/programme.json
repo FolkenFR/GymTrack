@@ -248,11 +248,11 @@
           "gif": "assets/gifs/low-row.gif"
         },
         {
-          "nom": "Curl (pupitre EZ / marteau en alternance)",
+          "nom": "Curl pupitre EZ",
           "series": 3,
           "reps": 12,
           "charge_kg": 20,
-          "detail": "pupitre : barre EZ + 5/côté ; marteau : 8 kg/main",
+          "detail": "barre EZ + 5 kg/côté — semaines impaires",
           "repos_s": 60,
           "progression": "+2,5 kg/côté",
           "chauffe": {
@@ -260,10 +260,23 @@
             "charge_kg": 10
           },
           "gif": "assets/gifs/curl-pupitre-ez.gif",
+          "semaine": "impaire",
           "alias": [
-            "Curl haltères",
-            "Curl marteau",
-            "Curl pupitre EZ"
+            "Curl (pupitre EZ / marteau en alternance)"
+          ]
+        },
+        {
+          "nom": "Curl marteau",
+          "series": 3,
+          "reps": 12,
+          "charge_kg": 8,
+          "detail": "8 kg/main, paumes face à face, coudes collés — semaines paires",
+          "repos_s": 60,
+          "progression": "+2 kg/main",
+          "gif": "assets/gifs/curl-pupitre-ez.gif",
+          "semaine": "paire",
+          "alias": [
+            "Curl haltères"
           ]
         },
         {

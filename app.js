@@ -293,10 +293,23 @@
     return { done, work, complete: work >= ex.series };
   }
   /** Nom de l'exercice à déplier : choix manuel, sinon le premier non terminé. */
+  /** Numéro de semaine ISO d'une date YYYY-MM-DD. */
+  function isoWeek(dateStr) {
+    const d = new Date(dateStr + 'T00:00:00Z');
+    const day = d.getUTCDay() || 7;
+    d.setUTCDate(d.getUTCDate() + 4 - day);
+    const y0 = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
+    return Math.ceil(((d - y0) / 86400000 + 1) / 7);
+  }
+  /** Exercices du jour : ceux marqués "paire"/"impaire" ne s'affichent qu'une semaine sur deux. */
+  function activeExercises(session, dateStr) {
+    const parity = isoWeek(dateStr) % 2 === 0 ? 'paire' : 'impaire';
+    return (session.exercices || []).filter((ex) => !ex.semaine || ex.semaine === parity);
+  }
   function openedExercise(session) {
     if (todayState.open === '-') return null;
     if (todayState.open) return todayState.open;
-    const next = (session.exercices || []).find((ex) => !exerciseProgress(ex).complete);
+    const next = activeExercises(session, todayState.date).find((ex) => !exerciseProgress(ex).complete);
     return next ? next.nom : null;
   }
 
@@ -321,7 +334,7 @@
         <button class="btn small" style="margin-top:8px" data-go="cardio">Ouvrir le formulaire cardio</button></div>`;
     } else {
       const opened = openedExercise(s);
-      s.exercices.forEach((ex, i) => { html += renderExercise(ex, s, i + 1, ex.nom === opened); });
+      activeExercises(s, todayState.date).forEach((ex, i) => { html += renderExercise(ex, s, i + 1, ex.nom === opened); });
       html += renderFreeExercise(s);
     }
 
