@@ -897,3 +897,20 @@ html[data-theme="nes"] #data-stats, html[data-theme="nes"] #programme-rules { fo
   html[data-theme="nes"] .sets .set-row:first-child::before, html[data-theme="nes"] .tabbar button.active::after,
   html[data-theme="nes"] .badge-record, html[data-theme="nes"] .rest-timer.over .rest-ready, html[data-theme="nes"] .toast::before { animation: none; }
 }
+
+/* --- 8 bits : sélecteurs Séance / Date de l'écran Aujourd'hui --- */
+html[data-theme="nes"] #screen-today > .row.gap {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 46%); align-items: start; gap: 10px;
+}
+html[data-theme="nes"] #screen-today .field { min-width: 0; }
+html[data-theme="nes"] #screen-today .field select,
+html[data-theme="nes"] #screen-today .field input[type=date] {
+  box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; min-height: var(--tap);
+  font-size: 10px; padding: 8px 8px; line-height: 1.4; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+html[data-theme="nes"] #screen-today .field select { padding-right: 28px; background-position: right 6px center; }
+html[data-theme="nes"] #screen-today .field input[type=date] {
+  -webkit-appearance: none; appearance: none; display: block; text-align: left;
+}
+html[data-theme="nes"] #screen-today .field input[type=date]::-webkit-date-and-time-value { text-align: left; margin: 0; }
+html[data-theme="nes"] #screen-today .field input[type=date]::-webkit-calendar-picker-indicator { padding: 0; margin: 0; width: 14px; height: 14px; }
