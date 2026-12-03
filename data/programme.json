@@ -113,8 +113,8 @@
           "nom": "Chest press incliné",
           "series": 4,
           "reps": 8,
-          "charge_kg": 50,
-          "detail": "45 / 45 / 50 / 50 (25 kg/côté en test)",
+          "charge_kg": 45,
+          "detail": "45 kg (22,5/côté) ; 40 le 1/12 en séance double",
           "repos_s": 90,
           "progression": "+2,5 kg/côté",
           "chauffe": {
@@ -169,8 +169,8 @@
           "nom": "Élévations latérales",
           "series": 3,
           "reps": 12,
-          "charge_kg": 6,
-          "detail": "6 kg/main",
+          "charge_kg": 7,
+          "detail": "7 kg/main",
           "repos_s": 60,
           "progression": "+1 kg/main",
           "gif": "assets/gifs/elevations-laterales.gif"
@@ -237,8 +237,8 @@
           "nom": "Low row",
           "series": 3,
           "reps": 10,
-          "charge_kg": 40,
-          "detail": "20 kg/côté",
+          "charge_kg": 45,
+          "detail": "22,5 kg/côté (50 passé sur la dernière le 3/12)",
           "repos_s": 60,
           "progression": "+2,5 kg/côté",
           "chauffe": {
@@ -276,6 +276,7 @@
           "gif": "assets/gifs/curl-pupitre-ez.gif",
           "semaine": "paire",
           "alias": [
+            "Curl Marteaux",
             "Curl haltères"
           ]
         },
