@@ -113,8 +113,8 @@
           "nom": "Chest press incliné",
           "series": 4,
           "reps": 8,
-          "charge_kg": 45,
-          "detail": "45 kg (22,5/côté) ; 40 le 1/12 en séance double",
+          "charge_kg": 50,
+          "detail": "50 kg (25/côté) — 55 sur la dernière quand ça passe",
           "repos_s": 90,
           "progression": "+2,5 kg/côté",
           "chauffe": {

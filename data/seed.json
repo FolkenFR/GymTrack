@@ -1,6 +1,6 @@
 {
  "version": 2,
- "exported_at": "2026-12-03T18:37:10Z",
+ "exported_at": "2026-12-04T20:10:00Z",
  "profil": {
   "taille_cm": null,
   "naissance": "",
@@ -3319,6 +3319,186 @@
    "charge_kg": 42,
    "chauffe": false,
    "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Chest press incliné",
+   "serie": 1,
+   "reps": 10,
+   "charge_kg": 20,
+   "chauffe": true,
+   "note": "chauffe"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Chest press incliné",
+   "serie": 2,
+   "reps": 8,
+   "charge_kg": 45,
+   "chauffe": false,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Chest press incliné",
+   "serie": 3,
+   "reps": 8,
+   "charge_kg": 45,
+   "chauffe": false,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Chest press incliné",
+   "serie": 4,
+   "reps": 8,
+   "charge_kg": 50,
+   "chauffe": false,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Chest press incliné",
+   "serie": 5,
+   "reps": 8,
+   "charge_kg": 50,
+   "chauffe": false,
+   "note": "50 validé"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Shoulder press",
+   "serie": 1,
+   "reps": 10,
+   "charge_kg": 10,
+   "chauffe": true,
+   "note": "chauffe"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Shoulder press",
+   "serie": 2,
+   "reps": 10,
+   "charge_kg": 30,
+   "chauffe": false,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Shoulder press",
+   "serie": 3,
+   "reps": 10,
+   "charge_kg": 25,
+   "chauffe": false,
+   "note": "redescendu à 25"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Shoulder press",
+   "serie": 4,
+   "reps": 10,
+   "charge_kg": 25,
+   "chauffe": false,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Dips assistés",
+   "serie": 1,
+   "reps": 8,
+   "charge_kg": 35,
+   "chauffe": false,
+   "note": "contrepoids"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Dips assistés",
+   "serie": 2,
+   "reps": 8,
+   "charge_kg": 28,
+   "chauffe": false,
+   "note": "contrepoids"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Dips assistés",
+   "serie": 3,
+   "reps": 8,
+   "charge_kg": 28,
+   "chauffe": false,
+   "note": "contrepoids"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Écartés haltères inclinés",
+   "serie": 1,
+   "reps": 12,
+   "charge_kg": 10,
+   "chauffe": false,
+   "note": "par main"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Écartés haltères inclinés",
+   "serie": 2,
+   "reps": 12,
+   "charge_kg": 10,
+   "chauffe": false,
+   "note": "par main"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Écartés haltères inclinés",
+   "serie": 3,
+   "reps": 12,
+   "charge_kg": 10,
+   "chauffe": false,
+   "note": "par main"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Élévations latérales",
+   "serie": 1,
+   "reps": 12,
+   "charge_kg": 7,
+   "chauffe": false,
+   "note": "par main"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Élévations latérales",
+   "serie": 2,
+   "reps": 12,
+   "charge_kg": 7,
+   "chauffe": false,
+   "note": "par main"
+  },
+  {
+   "date": "2026-12-04",
+   "seance": "Poussée",
+   "exercice": "Élévations latérales",
+   "serie": 3,
+   "reps": 12,
+   "charge_kg": 7,
+   "chauffe": false,
+   "note": "par main"
   }
  ],
  "cardio": [
