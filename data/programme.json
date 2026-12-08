@@ -114,7 +114,7 @@
           "series": 4,
           "reps": 8,
           "charge_kg": 50,
-          "detail": "50 kg (25/côté) — 55 sur la dernière quand ça passe",
+          "detail": "3 × 8 à 50, puis une série à 55 jusqu'à 8 reps",
           "repos_s": 90,
           "progression": "+2,5 kg/côté",
           "chauffe": {
@@ -131,7 +131,7 @@
           "series": 3,
           "reps": 10,
           "charge_kg": 30,
-          "detail": "25 / 25 / 30 kg total",
+          "detail": "30 kg total, jusqu'à 3 × 10 nets",
           "repos_s": 60,
           "progression": "+2,5 kg/côté",
           "chauffe": {
@@ -145,7 +145,7 @@
           "series": 3,
           "reps": 8,
           "charge_kg": 28,
-          "detail": "contrepoids 28",
+          "detail": "contrepoids 35 / 28 / 21",
           "repos_s": 60,
           "progression": "−5 contrepoids",
           "chauffe": {
@@ -160,7 +160,7 @@
           "series": 3,
           "reps": 12,
           "charge_kg": 10,
-          "detail": "10 kg/main",
+          "detail": "10 kg/main, 12 sur la dernière",
           "repos_s": 60,
           "progression": "+2 kg/main",
           "gif": "assets/gifs/ecartes-halteres-inclines.gif"
@@ -169,8 +169,8 @@
           "nom": "Élévations latérales",
           "series": 3,
           "reps": 12,
-          "charge_kg": 7,
-          "detail": "7 kg/main",
+          "charge_kg": 8,
+          "detail": "8 kg/main",
           "repos_s": 60,
           "progression": "+1 kg/main",
           "gif": "assets/gifs/elevations-laterales.gif"
@@ -223,7 +223,7 @@
           "series": 4,
           "reps": 8,
           "charge_kg": 42,
-          "detail": "contrepoids 42",
+          "detail": "3 × 8 à 42, puis une série à 35 jusqu'à 8 reps",
           "repos_s": 90,
           "progression": "−5 contrepoids",
           "chauffe": {
@@ -237,8 +237,8 @@
           "nom": "Low row",
           "series": 3,
           "reps": 10,
-          "charge_kg": 45,
-          "detail": "22,5 kg/côté (50 passé sur la dernière le 3/12)",
+          "charge_kg": 50,
+          "detail": "25 kg/côté",
           "repos_s": 60,
           "progression": "+2,5 kg/côté",
           "chauffe": {
@@ -285,7 +285,7 @@
           "series": 3,
           "reps": 15,
           "charge_kg": 15,
-          "detail": "15 kg, en fente ou assis",
+          "detail": "15, 17,5 sur la dernière",
           "repos_s": 60,
           "progression": "+5 kg",
           "chauffe": {
