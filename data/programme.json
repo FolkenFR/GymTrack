@@ -42,8 +42,8 @@
           "nom": "Presse à cuisses",
           "series": 3,
           "reps": 12,
-          "charge_kg": 90,
-          "detail": "presse horizontale, dos et bassin collés au dossier — hack squat, presse 45°, hip thrust et SDT en pause (bas du dos)",
+          "charge_kg": 110,
+          "detail": "3 × 12 à 110 (chauffe 50, montée 90 → 100)",
           "repos_s": 60,
           "progression": "+5 kg",
           "chauffe": {
@@ -60,7 +60,7 @@
           "series": 3,
           "reps": 12,
           "charge_kg": 35,
-          "detail": "montée 1 s, descente 2 s",
+          "detail": "35 kg, 40 en test sur la dernière",
           "repos_s": 60,
           "progression": "+5 kg",
           "chauffe": {
@@ -73,8 +73,8 @@
           "nom": "Leg curl assis",
           "series": 3,
           "reps": 12,
-          "charge_kg": 35,
-          "detail": "talons vers les fesses, bassin stable",
+          "charge_kg": 40,
+          "detail": "40 kg",
           "repos_s": 60,
           "progression": "+5 kg",
           "chauffe": {
@@ -114,7 +114,7 @@
           "series": 4,
           "reps": 8,
           "charge_kg": 50,
-          "detail": "3 × 8 à 50, puis une série à 55 jusqu'à 8 reps",
+          "detail": "3 × 8 à 50, puis une série à 55 jusqu'à 8 reps (6 le 15/12)",
           "repos_s": 90,
           "progression": "+2,5 kg/côté",
           "chauffe": {
@@ -145,7 +145,7 @@
           "series": 3,
           "reps": 8,
           "charge_kg": 28,
-          "detail": "contrepoids 35 / 28 / 21",
+          "detail": "contrepoids 35 / 28 / 21 / 14",
           "repos_s": 60,
           "progression": "−5 contrepoids",
           "chauffe": {
@@ -159,8 +159,8 @@
           "nom": "Écartés haltères inclinés",
           "series": 3,
           "reps": 12,
-          "charge_kg": 10,
-          "detail": "10 kg/main, 12 sur la dernière",
+          "charge_kg": 12,
+          "detail": "12 kg/main",
           "repos_s": 60,
           "progression": "+2 kg/main",
           "gif": "assets/gifs/ecartes-halteres-inclines.gif"
@@ -223,7 +223,7 @@
           "series": 4,
           "reps": 8,
           "charge_kg": 42,
-          "detail": "3 × 8 à 42, puis une série à 35 jusqu'à 8 reps",
+          "detail": "3 × 8 à 42, puis une série à 35 jusqu'à 8 reps (6 le 18/12)",
           "repos_s": 90,
           "progression": "−5 contrepoids",
           "chauffe": {
@@ -252,7 +252,7 @@
           "series": 3,
           "reps": 12,
           "charge_kg": 20,
-          "detail": "barre EZ + 5 kg/côté — semaines impaires",
+          "detail": "20 kg total : 12 / 8 / 6 le 18/12, viser 3 × 10",
           "repos_s": 60,
           "progression": "+2,5 kg/côté",
           "chauffe": {
@@ -284,8 +284,8 @@
           "nom": "Face pull",
           "series": 3,
           "reps": 15,
-          "charge_kg": 15,
-          "detail": "15, 17,5 sur la dernière",
+          "charge_kg": 17.5,
+          "detail": "17,5",
           "repos_s": 60,
           "progression": "+5 kg",
           "chauffe": {
